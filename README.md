@@ -1,5 +1,3 @@
-Here you go, Atul — a compact, SUSE-flavored Linux commands cheatsheet you can copy-paste into your notes. It covers SLES, openSUSE Leap, and Tumbleweed.
-
 # SUSE Linux Commands Cheatsheet
 
 ## 🧭 System & OS Info
@@ -230,5 +228,3 @@ sudo nmcli general reload && sudo systemctl restart NetworkManager
 ```
 
 ---
-
-If you want, I can drop this into a neat printable PDF or a Markdown file for your repo (with sections for SLES vs Tumbleweed best practices).
